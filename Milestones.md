@@ -1,11 +1,20 @@
 # Contents
 
- * [Iteration 0.1a](#iteration-01a)
  * [Release 0.1](#release-01)
+   - [Iteration 0.1a](#iteration-01a)
+   - [Iterations 0.1b](#iteration-01b)
+
+# Release 0.1
+
+First public release, primarily to be shown to the Tribune.
+
+## Iterations
+ * [0.1a](#iteration-01a)
+ * [0.1b](#iteration-01b)
 
 ## Iteration 0.1a
 
-Alpha to first public release. We will probably have a short iteration after this one (see 0.1)
+Alpha to first public release. We will probably have a short iteration after this one (see 0.1b)
 
 ### Specifications
 
@@ -16,12 +25,9 @@ Alpha to first public release. We will probably have a short iteration after thi
    - All documents
  * User can subscribe/unsubscribe to updated results on searches
 
-# Release 0.1
+# Iteration 0.1b
 
-First public release, primarily to be shown to the Tribune
-
-### Composed of iterations
- * [0.1a](#iteration-01a)
+Final iteration of first public release.
 
 ### Specifications (previous iterations plus)
 
