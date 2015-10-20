@@ -11,7 +11,7 @@ Alpha to first public release. We will probably have a short iteration after thi
    - All documents
  * User can subscribe/unsubscribe to updated results on searches
 
-## Release 0.1
+# Release 0.1
 
 First public release, primarily to be shown to the Tribune
 
