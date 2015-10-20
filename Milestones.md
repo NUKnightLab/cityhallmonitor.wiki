@@ -16,7 +16,7 @@ Alpha to first public release. We will probably have a short iteration after thi
 First public release, primarily to be shown to the Tribune
 
 ### Composed of iterations
- * 0.1a
+ * [0.1a](#iteration-01a)
 
 ### Specifications (previous iterations plus)
 
