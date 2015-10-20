@@ -16,6 +16,10 @@ First public release, primarily to be shown to the Tribune.
 
 Alpha to first public release. We will probably have a short iteration after this one (see 0.1b)
 
+### Schedule
+
+Oct. 12, 2015 - Oct. 23, 2015
+
 ### Specifications
 
  * User can search City Clerk documents
@@ -28,6 +32,10 @@ Alpha to first public release. We will probably have a short iteration after thi
 # Iteration 0.1b
 
 Final iteration of first public release.
+
+### Schedule
+
+Oct. 26, 2015 - Nov. 6, 2015
 
 ### Specifications
 
