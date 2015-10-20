@@ -1,3 +1,8 @@
+# Contents
+
+ * [Iteration 0.1a](#iteration-01a)
+ * [Release 0.1](#release-01)
+
 ## Iteration 0.1a
 
 Alpha to first public release. We will probably have a short iteration after this one (see 0.1)
