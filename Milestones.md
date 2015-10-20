@@ -29,7 +29,7 @@ Alpha to first public release. We will probably have a short iteration after thi
 
 Final iteration of first public release.
 
-### Specifications (previous iterations plus)
+### Specifications
 
  * Search result summaries (e.g. Matter info aggregates)
  * Default search ignores documents determined to be routine, boring, or non-informative
