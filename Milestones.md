@@ -1,3 +1,5 @@
+This is a test of minor content change
+
 # Contents
 
  * [Release 0.1](#release-01)
