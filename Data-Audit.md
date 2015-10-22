@@ -12,7 +12,7 @@ If the document does not actually exist, run `pull_pdfs` for the associated Matt
 
 **Document not found in DocumentCloud, no match for hyperlink/source but MatterAttachmentId is associated with different hyperlink/source**
 
-We are not sure why this happens.  If the `MatterAttachment.hyperlink` changed, then the `MatterAttachment.last_modified` should have changed, and `pull_pdfs` would have seen that `last_modified >= link_obtained_at`.
+We are not sure why this happens.  If the `MatterAttachment.hyperlink` changed, then the `MatterAttachment.last_modified` should have changed, and `pull_pdfs` would have seen that `last_modified >= link_obtained_at`.  Spot checks indicated the the database matches the most recent information from Legistar.
 
 Manual fix:  Run `pull_pdfs` for the associated Matter id and manually change the old document to `Access: Private` on DocumentCloud.
 
